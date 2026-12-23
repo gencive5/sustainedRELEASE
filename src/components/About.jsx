@@ -14,7 +14,7 @@ return <>
     Toutes les publications sont vérifiées avant d'être publiées 
     Nous privilégions le travail de personnes autodidactes et ou hors parcours scolaire
     
-    face à la violence de l'impérialisme colonial Occidental et americain organisons nous et renforcons les réseaux contestataires
+    face à la violence de l'impérialisme colonial Occidental et américain organisons nous et renforcons les réseaux contestataires
     
     Pour partager vos musiques ou autres fichiers audio vous pouvez tout envoyer à cette adresse!
     Kassbarian@proton.me</p>  
